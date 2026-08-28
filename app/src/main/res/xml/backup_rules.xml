@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<full-backup-content>
+    <exclude domain="sharedpref" path="shield_pin.xml" />
+    <exclude domain="sharedpref" path="shield_lock.xml" />
+    <exclude domain="database" path="shield_stats.db" />
+</full-backup-content>

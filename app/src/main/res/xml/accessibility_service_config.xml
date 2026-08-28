@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<accessibility-service xmlns:android="http://schemas.android.com/apk/res/android"
+    android:accessibilityEventTypes="typeViewTextChanged|typeViewTextSelectionChanged|typeWindowStateChanged|typeWindowContentChanged|typeViewClicked"
+    android:accessibilityFeedbackType="feedbackGeneric"
+    android:accessibilityFlags="flagDefault|flagIncludeNotImportantViews|flagReportViewIds|flagRetrieveInteractiveWindows"
+    android:canRetrieveWindowContent="true"
+    android:canPerformGestures="true"
+    android:description="@string/accessibility_service_description"
+    android:notificationTimeout="50"
+    android:packageNames="com.android.chrome,com.chrome.beta,com.chrome.dev,com.chrome.canary,org.mozilla.firefox,org.mozilla.fenix,org.mozilla.focus,com.microsoft.emmx,com.sec.android.app.samsungbrowser,com.opera.browser,com.opera.mini.native,com.brave.browser,com.duckduckgo.mobile.android,com.vivaldi.browser,com.mi.globalbrowser,com.android.browser,com.android.webview,com.google.android.webview,com.google.android.youtube,com.instagram.android,com.android.settings" />
